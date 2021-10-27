@@ -1,3 +1,6 @@
+This page highlights the key add-ons to technical documentation and style guide. Examples of Table of Contents (TOC), types of headers, 
+tables, email links and links to code.
+
 # Portfolio
 ## Task-Orientated and Software Documents
 This portfolio is a collection of my Technical Writing 

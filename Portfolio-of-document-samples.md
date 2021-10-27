@@ -3,6 +3,10 @@
 This portfolio is a collection of my Technical Writing 
 
 
+# Table of Contents
+1. [Software Documents](#Software-Documents)
+2. [Portfolio](#Portfolio)
+
 
 | col1 | col2 | col3 |
 --- | --- | ---
@@ -12,3 +16,5 @@ This portfolio is a collection of my Technical Writing
 
 
 [danthomas202@hotmail.com](mailto:danthomas202@hotmail.com)
+
+

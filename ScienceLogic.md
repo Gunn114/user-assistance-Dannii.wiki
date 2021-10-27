@@ -1,5 +1,5 @@
 ### Summary
-Here you will find some of the features provided by ScienceLogic in terms of VM monitoring management and status.
+Here you will find some of the features provided by ScienceLogic in terms of Virtual Machine (VM) monitoring management and status.
 ### Detailed Overview
 You can use ScienceLogic as a monitoring tool, incorporated with JIRA to actively raise incident and effectively manage SLA targets within the operations department. 
 
@@ -11,3 +11,22 @@ ScienceLogic has 5 main alert types to be familiar with:
 * Red - Critical error being reported
 
 ### Example
+This guide will outline the process to follow to check the validity and severity of alerts. It is most helpful when you have the VM name and nothing else, from this you can get the VDC, vCentre and vOrg details regarding the customer.
+
+### process
+In the  procedure you will be able to identify the VM within ScienceLogic to actively identify the customers' VM that is in error and investigate accordingly. Having all the correct information will enable navigation of the vCenter to be more efficient and less time consuming.
+
+### Prerequisites
+Before you start you should be familiar with the ScienceLogic search function and SQL queries under the Database tab. A guide on the Database can be found in the Site Reliability repository.
+
+### Steps
+1. Under Device Name enter the VM name or GUID (in part or full)
+2. Select the correct VM (if there are duplicates see _fig 1_)
+3. Select and view Device summary
+
+_Fig 1_
+Navigate to SINT and select Accounts, search for the VM name or GUID (in full) and a list of customers will appear, cross reference the number of the account to that of what is displayed within the GUID. This will identify the correct VM.
+
+### Result
+After following the steps you will have the device name of the VM, location of the vCentre, location of the ESXi host and the storage pool to which the VM belongs to. This saves time on manually searching with just the VM name in vSphere.
+

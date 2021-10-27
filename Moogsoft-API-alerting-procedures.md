@@ -7,9 +7,9 @@ This guide lists the best practices for working with Moogsoft API software. Befo
 ![Flowchart](https://github.com/Gunn114/user-assistance-Dannii/blob/main/Moogsoft1.jpg)
 
 _Fig 1_ – Once a situation has been created assign yourself to the situation so you can investigate the alert. Once done conduct the following steps:
-1.	Create a JIRA ticket on the NOC kaban board (assign, own, resolve)
+1.	Create a JIRA ticket on the board (assign, own, resolve)
 2.	Add the JIRA ticket number and summary to the Moog situation.
-3.	Add the https link to the JIRA ticket in the ‘collaboration tab’ (this will allow other teams to see the alert especially if it is specific to them, for example; OpenStack, ASR, Azure, Cloud Native)
+3.	Add the https link to the JIRA ticket in the ‘collaboration tab’ (this will allow other teams to see the alert especially if it is applicable to them, for example; OpenStack, VMWare, etc)
 4.	Add the https link to the Moog situation in the JIRA ticket 
 
 _Fig 2_
@@ -23,6 +23,6 @@ _Fig 3_
 1. This highlights to other operators before performing any actions that the situation is under investigation
 
 
-At the end of each shift, ensure anything that is not important should be unassigned from yourself and anything that needs handing over is mentioned to the next shift and processed accordingly.
+At the end of each day ensure anything that you currently are linked to should be unassigned from yourself and anything that needs handing over is mentioned to the next shift and processed accordingly.
 This guide is designed to guide operators to use Moogsoft API and JIRA to effectively manage alerts relating to system infrastructure. There is added value in following the processes to maintain company SLA target standards for all levels of alerts. 
 

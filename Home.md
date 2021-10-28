@@ -1,5 +1,5 @@
-## Welcome to the user-assistance-Dannii wiki!
+## Welcome to the user-assistance-Dannii wiki! 😄 
 
-This is a collection of my Markdown documentation for Technical Writing.
+This is a collection of my Markdown documentation for Technical Writing ✍️💻 
 
-As a Junior writer, this is my portfolio to showcase my skills in both Technical writing and GitHub to progress in my career
+As a Junior writer, this is my portfolio 📖 to showcase my skills in both Technical writing 📚 and GitHub to progress in my career 👍 

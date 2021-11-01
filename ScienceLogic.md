@@ -17,7 +17,7 @@ This guide will outline the process to follow to check the validity and severity
 In this set of procedures you will be able to identify the VM within ScienceLogic to actively identify the customers' VM that is alerting and investigate accordingly. Having all the correct information will enable navigation of the vCenter to be more efficient and less time consuming.
 
 ### Prerequisites
-Before you start you should be familiar with the ScienceLogic search function and SQL queries under the Database tab. A guide on the Database can be found in the Site Reliability repository.
+Before you start, you should be familiar with the ScienceLogic search function and SQL queries under the Database tab. A guide on the Database can be found in the Site Reliability repository.
 
 ### Steps
 1. Under Device Name enter the VM name or Unique Identification Number (UID)

@@ -22,7 +22,7 @@ Before you start, you should be familiar with the ScienceLogic search function a
 ### Steps
 1. Under Device Name enter the VM name or Unique Identification Number (UID)
 2. Select the correct VM (if there are duplicates see _fig 1_)
-3. Select and view Device summary
+3. Select and view Device Summary
 
 _Fig 1_
 Navigate to SINT and select Accounts, search for the VM name or UID (in full) and a list of customers will appear, cross reference the number of the account to that of what is displayed within the UID. This will identify the correct VM, for example: start_VM01 - UID: 2f7650-943-4gs8-2214

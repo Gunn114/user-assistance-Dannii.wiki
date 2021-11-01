@@ -13,7 +13,7 @@ ScienceLogic has 5 main alert types to be familiar with:
 ### Example
 This guide will outline the process to follow to check the validity and severity of alerts. It is most helpful when you have the VM name and nothing else, from this you can get the VDC, vCentre and vOrg details regarding the customer.
 
-### process
+### Process
 In the  procedure you will be able to identify the VM within ScienceLogic to actively identify the customers' VM that is in error and investigate accordingly. Having all the correct information will enable navigation of the vCenter to be more efficient and less time consuming.
 
 ### Prerequisites

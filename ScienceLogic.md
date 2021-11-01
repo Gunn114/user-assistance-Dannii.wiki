@@ -25,8 +25,8 @@ Before you start, you should be familiar with the ScienceLogic search function a
 3. Select and view Device Summary
 
 _Fig 1_
-Navigate to SINT and select Accounts, search for the VM name or UID (in full) and a list of customers will appear, cross reference the number of the account to that of what is displayed within the UID. This will identify the correct VM, for example: start_VM01 - UID: 2f7650-943-4gs8-2214
+Navigate to SINT and select Accounts, search for the VM name or UID (in full) and a list of customers will appear, cross reference the number of the account to that of what is displayed within the UID. This will identify the correct VM, for example: start_VM01 - UID: 2f7650-943-4gs8-2214.
 
 ### Result
-After following the steps you will have the device name of the VM, location of the vCentre, location of the ESXi host and the storage pool to which the VM belongs to. This saves time on manually searching with just the VM name in vSphere.
+After following the steps you will have the device name of the VM; location of the vCentre, location of the ESXi host and the storage pool to which the VM belongs to. This saves time on manually searching with just the VM name in vSphere.
 

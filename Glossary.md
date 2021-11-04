@@ -1,45 +1,45 @@
-* **ACL** - Access Control List
-**ASR** - Automation Service Reliability
-**BIOS** - Basic Input Output System
-**CMBD** - Configuration Management Database Software
-**CLI** - Command Line Interface
-**DCUI** - Direct Console User Interface
-**DCV** - Data Centre Virtualisation
-**DPM** - Distributed Power Management
-**DRS** - Distributed Resource Scheduler
-**DS** - Distributed Switch
-**FT** - Fault Tolerance
-**GUI** - Graphical User Interface
-**HA** - High Availability
-**HIPS** - Host based Intrusion Prevention System
-**HT/HTT** - Hyper Threading / Hyper Threading Technology
-**IAM** - Identity and Access Management
-**IDS** - Intrusion Detection System
-**IPS** - Intrusion Prevention System
-**LAN** - Local Area Network
-**LLDP** - Link Layer Discovery Protocol
-**LUN** - Logical Unit Numbers
-**MTU** - Maximum Transmission Unit
-**NIC** - Network Interface Card
-**NTP** -
-**PSC** - Platform Services Controller
-**RAM** - Random Access Memory
-**RDM** - Raw Device Mapping
-**ROM** - Read-Only Memory
-**RPO** - Recovery Point Objectives
-**RTO** - Recovery Time Objectives
-**SAN** - Storage Area Network
-**SDDC** - Software Defined Data Centre
-**SEMPS** - Software Engineering  Management Platform Service
-**SLA** - Service Level Agreement
-**SRM** - Site Recovery Manager
-**SSO** - Single Sign-On
-**VAL** - Vendor Abstraction Layer
-**VCA-DCV** - VMware Certified Associate-Data Center Virtualisation
-**VCM** - vCentre Configuration Manager
-**VCSA** - vCentre Service Appliance
-**VDP** - vSphere Data Protection
-**VMA** - vSphere Management Assistant  
-**VPN** - Virtual Private Network
+1. **ACL** - Access Control List
+1. **ASR** - Automation Service Reliability
+1. **BIOS** - Basic Input Output System
+1. **CMBD** - Configuration Management Database Software
+1. **CLI** - Command Line Interface
+1. **DCUI** - Direct Console User Interface
+1. **DCV** - Data Centre Virtualisation
+1. **DPM** - Distributed Power Management
+1. **DRS** - Distributed Resource Scheduler
+1. **DS** - Distributed Switch
+1. **FT** - Fault Tolerance
+1. **GUI** - Graphical User Interface
+1. **HA** - High Availability
+1. **HIPS** - Host based Intrusion Prevention System
+1. **HT/HTT** - Hyper Threading / Hyper Threading Technology
+1. **IAM** - Identity and Access Management
+1. **IDS** - Intrusion Detection System
+1. **IPS** - Intrusion Prevention System
+1. **LAN** - Local Area Network
+1. **LLDP** - Link Layer Discovery Protocol
+1. **LUN** - Logical Unit Numbers
+1. **MTU** - Maximum Transmission Unit
+1. **NIC** - Network Interface Card
+1. **NTP** -
+1. **PSC** - Platform Services Controller
+1. **RAM** - Random Access Memory
+1. **RDM** - Raw Device Mapping
+1. **ROM** - Read-Only Memory
+1. **RPO** - Recovery Point Objectives
+1. **RTO** - Recovery Time Objectives
+1. **SAN** - Storage Area Network
+1. **SDDC** - Software Defined Data Centre
+1. **SEMPS** - Software Engineering  Management Platform Service
+1. **SLA** - Service Level Agreement
+1. **SRM** - Site Recovery Manager
+1. **SSO** - Single Sign-On
+1. **VAL** - Vendor Abstraction Layer
+1. **VCA-DCV** - VMware Certified Associate-Data Center Virtualisation
+1. **VCM** - vCentre Configuration Manager
+1. **VCSA** - vCentre Service Appliance
+1. **VDP** - vSphere Data Protection
+1. **VMA** - vSphere Management Assistant  
+1. **VPN** - Virtual Private Network
 
 

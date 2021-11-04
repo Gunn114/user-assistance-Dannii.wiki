@@ -7,3 +7,4 @@ This is a Cisco product that manages the network hardware. Within the menu you w
 ### Leafs
 These are switches that are connected to physical devices on the infrastructure, that require network traffic. There is resiliency if a leaf (or spine) has an outage or downtime, there will be coverage through multiple links to devices to ensure a consistent network connection to the device.
 
+![leaf connection](https://github.com/Gunn114/user-assistance-Dannii/blob/main/leaf.jpg)

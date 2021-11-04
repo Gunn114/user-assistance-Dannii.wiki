@@ -26,3 +26,8 @@ _Fig 3_
 At the end of each day ensure anything that you currently are linked to should be unassigned from yourself and anything that needs handing over is mentioned to the next shift and processed accordingly.
 This guide is designed to guide operators to use Moogsoft AIOps and JIRA to effectively manage alerts relating to system infrastructure. There is added value in following the processes to maintain company SLA target standards for all levels of alerts. 
 
+## Investigations
+It is good practice as an operator to investigate all alerts, even if they are being caused due to change management BAU tasks, as there may be an underlying issue that could potentially cause an outage. 
+A cause for many alerts with devices is usually down to connectivity withe environment of the host, one way to check this is to run an snmp check. To do this run the following:
+* ``/etc/init.d/snmpd status``
+* ``/etc/init.d/snmpd start``

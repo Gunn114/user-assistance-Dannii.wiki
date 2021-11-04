@@ -1,4 +1,4 @@
-## Host clusters
+### Host clusters
 Represents the combined compute resources of a group of hosts, for example: CLU-GRP-EL04 is a host cluster within a vCentre. Each of these hosts have 20 GCPU's at 2.80Ghz, there are a total of 8 in a cluster, this has a combined output of 447.84Ghz compute power and 3TB of memory.
 
 ## ESXi (bare metal hypervisor)

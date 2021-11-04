@@ -15,8 +15,8 @@ There should be a backup policy in place that manages the client, groups and mem
 An error for 'No VM' is likely that the customer has deleted the VM but the snapshot and copy is still within the system via the policy group. A System Administrator will have to manually update the details and remove the snapshot from the vCentre. It is good practice to check prior if there is a connection issue between the VM and the vCentre.
 
 Run the following commands on the grid:
-* ``dpnctl status
-* ``status dpn
+* ``dpnctl status``
+* ``status dpn``
 
 ## Replication Jobs
 Process that takes the data from 1 storage location to another, this will copy the VM's and ensure they are backed up. However, this does create duplicates of snapshots that should be removed manually, as these duplicates will clash when the backup is being made, causing a backup failure.

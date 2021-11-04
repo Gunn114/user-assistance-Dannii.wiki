@@ -1,4 +1,4 @@
-**ACL** - Access Control List
+* **ACL** - Access Control List
 **ASR** - Automation Service Reliability
 **BIOS** - Basic Input Output System
 **CMBD** - Configuration Management Database Software

@@ -11,21 +11,26 @@ ScienceLogic has 5 main alert types to be familiar with:
 * Red - Critical error being reported
 
 ### Example
-This guide will outline the process to follow to check the validity and severity of alerts. It is most helpful when you have the VM name and nothing else, from this you can get the VDC, vCentre and vOrg details regarding the customer.
+This guide will outline the process to follow to check the validity and severity of alerts. It is most helpful when you have the VM name and nothing else, from this you can get the Virtual Data Centre (VDC), vCentre and Virtual Organisation(vOrg) details regarding the customer.
 
 ### Process
-In this set of procedures you will be able to identify the VM within ScienceLogic to actively identify the customers' VM that is alerting and investigate accordingly. Having all the correct information will enable navigation of the vCenter to be more efficient and less time consuming.
+In this set of procedures you will be able to identify the VM within ScienceLogic to actively identify the customers' VM that is alerting and investigate accordingly. Having all the correct information will enable navigation of the v Center to be more efficient and less time consuming.
 
 ### Prerequisites
 Before you start, you should be familiar with the ScienceLogic search function and SQL queries under the Database tab. A guide on the Database can be found in the Site Reliability repository.
 
+There are a couple of columns that you should understand and use when conducting investigations of errors and alerts.
+* Organisation - Categorises devices into different zones (dependent on the virtualised environment)
+* Name - The device that is alerting, an event will be created with details, this is critical data that should always be mentioned in every ticket raised.
+* Event Message - Describes the problem  and error that the device is experiencing in the environment. This column is use to determine the root cause, checking this with Alert resolution page on Confluence will have steps to known issues.
+* Severity - Denotes the impact of the event (under the five types as listed here 
+
 ### Steps
 1. Under Device Name enter the VM name or Unique Identification Number (UID)
-2. Select the correct VM (if there are duplicates see _fig 1_)
+2. Select the correct VM 
 3. Select and view Device Summary
 
-_Fig 1_
-Navigate to SINT and select Accounts, search for the VM name or UID (in full) and a list of customers will appear, cross reference the number of the account to that of what is displayed within the UID. This will identify the correct VM, for example: start_VM01 - UID: 2f7650-943-4gs8-2214.
+Unacknowledged alerts - in the Acknowledge field enter !* (! stands for 'not' and * 'anything')to find any device that starts with a specific name use ^ (^ means 'start', for example; ^esx0). Using $ will allow a search of the environment of the device (tier 1 or 2).
 
 ### Result
 After following the steps you will have the device name of the VM; location of the vCentre, location of the ESXi host and the storage pool to which the VM belongs to. This saves time on manually searching with just the VM name in vSphere.

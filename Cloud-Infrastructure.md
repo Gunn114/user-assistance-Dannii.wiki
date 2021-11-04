@@ -22,3 +22,5 @@ These are individual installations of Operating Systems that are abstracted from
 
 ## vCentre
 This is where hosts and VM's are managed via the vSphere client. See the below image for the simplified structure.
+
+[ESXi Hosts & Clusters](https://github.com/Gunn114/user-assistance-Dannii/blob/main/ESXi.jpg)

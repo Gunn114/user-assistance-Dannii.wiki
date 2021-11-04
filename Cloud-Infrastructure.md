@@ -2,7 +2,7 @@
 Represents the combined compute resources of a group of hosts, for example: CLU-GRP-EL04 is a host cluster within a vCentre. Each of these hosts have 20 GCPU's at 2.80Ghz, there are a total of 8 in a cluster, this has a combined output of 447.84Ghz compute power and 3TB of memory.
 
 ### ESXi (bare metal hypervisor)
-These are enterprise-class, type-1 hypervisors for deploying and serving virtual computers. As a type-1 they are used to abstract processor, memory, storage and networking resources. They are not specifically software that is installed on an operating system; as they integrate vital OS components.
+These are enterprise-class, type-1 hypervisors developed by VMware for deploying and serving virtual computers. As a type-1 they are used to abstract processor, memory, storage and networking resources. They are not specifically software that is installed on an operating system; as they integrate vital OS components.
 
 ### Resource Pools
 These are used to reserve CPU and memory across a host cluster. These also contain the specific details of customer Virtual Machines (VM).
@@ -47,3 +47,11 @@ These use VMFS datastores backed by SAN's for the environment.
 * Managed by Unisphere (software) and divided into Logical Unit numbers (LUN)
 * LUN's are presented to the ESXi hosts over fiber optic cabling
 * From vSphere a datastore can be created by taking one of the LUN's and formatting to VMFS
+
+### Unified Computing System (UCS)
+They are converged data center architecture that integrates computing, networking and storage resources to increase efficiency and enable centralised management. Simplifying the number of devices that need to be connected, configured, cooled and secured.
+
+Known products like Cisco UCS have the ability to support traditional operating system (OS) and application stacks in physical environments, and optimized for virtualised environments. Similar systems include HP BladeSystem Matrix, Liquid Computing's LiquidIQ, Sun Modular Datacenter and InteliCloud 360.
+
+### Unisphere
+Unified Storage Management from Dell, EMC Unisphere uses replication and host I/O limits to protect stored data. 

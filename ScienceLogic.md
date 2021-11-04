@@ -35,6 +35,7 @@ There are a couple of columns that you should understand and use when conducting
 1. Under Device Name enter the VM name or Unique Identification Number (UID)
 2. Select the correct VM 
 3. Select and view Device Summary
+4. Check in SINT
 
 Unacknowledged alerts - in the Acknowledge field enter !* (! stands for 'not' and * 'anything')to find any device that starts with a specific name use ^ (^ means 'start', for example; ^esx0). Using $ will allow a search of the environment of the device (tier 1 or 2).
 

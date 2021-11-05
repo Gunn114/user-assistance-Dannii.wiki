@@ -11,6 +11,7 @@ In ScienceLogic devices certificates will alert with imminent expiry or have alr
 
 SELECT FROM master_dev.device_certificates
 WHERE did = 00000
+
 DELETE FROM master_dev.device_certificates
 
 * You must have the correct 'did' code to make sure that the correct certificate is removed.

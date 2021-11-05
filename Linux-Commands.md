@@ -14,7 +14,7 @@ WHERE did = 00000
 
 DELETE FROM master_dev.device_certificates
 
-* You must have the correct 'did' code to make sure that the correct certificate is removed.
+* You must have the correct 'did' code to make sure that the expired certificate is removed.
 
 ## Data File Usage Elasticsearch
 On some devices a number of indices remain stuck when the device is running in the virtual environment running the Linux commands will remove archived and outdated entries.

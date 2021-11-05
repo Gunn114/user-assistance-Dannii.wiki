@@ -40,7 +40,7 @@ As a managed monitoring tool in the stages of implementation, it is important to
 6. ``# /opt/opsview/watchdog/bin/opsview-monit status``
 7. ``# /opt/opsview/watchdog/bin/opsview-monit summary``
 
-* The outputs for the above commands will allow the operator to monitor system health whilst automation, network and file changes are being carried out on Opsview.
+* The outputs for the above commands will allow the system administrator to monitor system health whilst automation, network and file changes are being carried out on Opsview.
 
 ## FTP Usage
 Alerts for ftp usage will appear when the threshold has been reached, this is set to 80%. When this alerts the file usage needs to be investigated and reduced.

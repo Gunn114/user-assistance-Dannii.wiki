@@ -1,7 +1,7 @@
 ## SNMP status and restart
 This networking protocol may fail to start or be triggered by a trap alert, when monitoring network-connected devices running the command will restart the service to bring connectivity back to the device. A common alert is - Failed UDP-SNMP.
 
-1. SHH to the device
+1. SSH to the device
 2. Enter ``service snmpd status``
 3. Enter ``service snmpd stop``
 4. Enter ``service snmpd start``

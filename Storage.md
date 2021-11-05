@@ -10,7 +10,7 @@ This will show all activity to find specific details for backups - failed, no pr
 1. Navigate to Client tab in Avamar
 2. Show more '...' 
 3. Navigate to **Activity**, then select **Monitor**, and click on **filter**
-4. selecting a specific detail, here you can view a particular VM and the details of the backup log files when investigating a failed or timed out backup
+4. Here you can view a particular VM and the details of the backup log files when investigating a failed or timed out backup
 5. The summary of errors from the log will identify the root cause of the backup failure, this can be raised with the customer and rectified in the next backup window
 
 ## Activity Report

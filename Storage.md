@@ -17,7 +17,10 @@ This will show all activity to find specific details for backups - failed, no pr
 This report generates all of the activity over the backup window in CSV format, but you will not be able to see the activity log.
 To see this report:
 
-* On the report click 'Ctrl + A' - Select All - Ctrl + C - open Excel spreadsheet and paste (Ctrl+ V) - Select filters in Excel and filter what you don't need to view. This will narrow down your search and the amount of devices backed up that can be on certain hosts, into the hundreds.
+1. On the report click 'Ctrl + A' 
+2. Select All and Ctrl + C 
+3. Open an Excel spreadsheet and paste (Ctrl+ V)
+4. Select filters in Excel and filter for free space and all clients in the selected vCentre
 
 ### Account Management 
 This will enable you to view events and add a VM to one of the grids. Find the VM in the sub folders of the VM entity, select the folder, this will then automatically add the VM to that domain for backup.
@@ -26,7 +29,7 @@ This will enable you to view events and add a VM to one of the grids. Find the V
 
 It is important to check that the current consumed amount of the storage pool is below 84% and that subscribed storage is below 100%. This is because storage pools require 10-15% free capacity to perform maintenance tasks, such as garbage collection. The storage becomes critical after 85%.
 
-| Storage Pool | Subscribed Storage | free Capacity
+| Storage Pool | Subscribed Storage | Free Space
 --- | --- | ---
 | 84% | Below 100% | 10-15% |
 

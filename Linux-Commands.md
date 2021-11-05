@@ -8,7 +8,7 @@ This networking protocol  may fail to start or be triggered by a trap alert, whe
 *cd mapper*
 sudo find /ftp/*-mintime +30 -typef-exec rm
 
-
+##Certificate expiry
 SELECT FROM master_dev.device_certificates
 WHERE did = 00000
 DELETE FROM master_dev.device_certificates

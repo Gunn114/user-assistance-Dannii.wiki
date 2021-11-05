@@ -28,6 +28,6 @@ This guide is designed to guide operators to use Moogsoft AIOps and JIRA to effe
 
 ## Investigations
 It is good practice as an operator to investigate all alerts, even if they are being caused due to change management BAU tasks, as there may be an underlying issue that could potentially cause an outage. 
-A cause for many alerts with devices is usually down to connectivity within the environment of the host, one way to check this is to run an snmp check. To do this run the following Linux commands in putty:
+A cause for many alerts with devices is usually down to connectivity within the environment of the host, one way to check this is to run an snmp check. To do this connect to the device via putty and run the following Linux commands:
 * ``/etc/init.d/snmpd status``
 * ``/etc/init.d/snmpd start``

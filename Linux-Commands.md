@@ -17,7 +17,7 @@ DELETE FROM master_dev.device_certificates
 * You must have the correct 'did' code to make sure that the expired certificate is removed.
 
 ## Data File Usage - Elasticsearch
-On some devices a number of indices remain stuck when the device is running in the virtual environment running the Linux commands will remove archived and outdated entries.
+On some devices a number of indices remain stuck when the device is running in the virtual environment, running the Linux commands will remove archived and outdated entries.
 
 1. SSH to device
 2. Enter ``sudo su``

@@ -30,19 +30,22 @@ It is important to check that the current consumed amount of the storage pool is
 --- | --- | ---
 | 84% | Below 100% | 10-15% |
 
-Customers will want to run backups and snapshot protection between 7-20 days, the garbage collection will clean up storage out of retention items and junk files.
+* When the scheduler state stops backups will not begin, there should be a specific time on when the backup window runs, for example between 1900-0700 hrs
 
-Maintenance activity on storage will carry out a Health File System (HFS) check that generates a Checkpoint that needs to be complete and valid to ensure backups are synced and recorded, with snapshot protection.
+* There should be a backup policy in place that manages the client, groups and members, if this is disabled, backups will not run
 
-When the scheduler state stops backups will not begin, there should be a specific time on when the backup window runs, for example between 1900-0700 hrs.
-
-There should be a backup policy in place that manages the client, groups and members, if this is disabled, backups will not run.
-
-An error for 'No VM' is likely that the customer has deleted the VM but the snapshot and copy is still within the system via the policy group. A System Administrator will have to manually update the details and remove the snapshot from the vCentre. It is good practice to check prior if there is a connection issue between the VM and the vCentre.
+* An error for 'No VM' is likely that the customer has deleted the VM but the snapshot and copy is still within the system via the policy group. A System Administrator will have to manually update the details and remove the snapshot from the vCentre. It is good practice to check prior if there is a connection issue between the VM and the vCentre.
 
 Run the following commands on the grid:
 * ``dpnctl status``
 * ``status dpn``
+
+### Things to note
+Customers will want to run backups and snapshot protection of between 7-20 days, the garbage collection will clean up out of retention items and junk files.
+
+Automated maintenance activity will carry out a Health File System (HFS) check that generates a Checkpoint, this needs to be complete and valid to ensure backups are synced and recorded, including snapshot protection.
+
+
 
 
 

@@ -1,7 +1,7 @@
 ## Summary
 Here you will find some of the features provided by ScienceLogic in terms of Virtual Machine (VM) monitoring management and status.
 ### Detailed Overview
-Is a monitoring tool for collecting and receiving information about health, performance and infrastructure in a virtualisation environment. It can also be used in conjunction with JIRA to actively raise service tickets and effectively manage SLA targets within the operations department. 
+ScienceLogic is a monitoring tool for collecting and receiving information about health, performance and infrastructure in a virtualisation environment. It can also be used in conjunction with JIRA to actively raise service tickets and effectively manage SLA targets within the operations department. 
 
 ### Main Alert Types
 ScienceLogic has 5 main alert types to be familiar with:

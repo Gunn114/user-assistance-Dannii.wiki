@@ -15,8 +15,8 @@ For example; 2 leafs down could mean both physical hardware cables are damaged o
 * Switch upgrades - host will lose the link but will still be online and connected by another leaf
 
 ### Interfaces
-There are two types of interface within the APIC manager that will help identify connectivity, maintenance and other functions of network management.
-* Physical - operational which identifies up and down statuses 
+There are two types of interface within the APIC Manager that will help identify connectivity, maintenance and other functions of network management.
+* Physical - operational which identifies up and down status 
 * Virtual - for network maintenance and architecture
 
 

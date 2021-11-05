@@ -34,7 +34,7 @@ It is important to check that the current consumed amount of the storage pool is
 
 * There should be a backup policy in place that manages the client, groups and members, if this is disabled, backups will not run
 
-* An error for 'No VM' is likely that the customer has deleted the VM but the snapshot and copy is still within the system via the policy group. A System Administrator will have to manually update the details and remove the snapshot from the vCentre. It is good practice to check prior if there is a connection issue between the VM and the vCentre.
+* An error for 'No VM' is one of two issues; there is a connection issue between the VM and the vCentre, this requires an investigation of the network. Or the customer has deleted the VM but the snapshot and copy is still within the system via the policy group. A System Administrator needs to manually  update the policy details and remove the snapshot from the vCentre.
 
 Run the following commands on the grid:
 * ``dpnctl status``

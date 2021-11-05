@@ -1,4 +1,4 @@
-## SNMP status and restart
+## SNMP Status and Restart
 This networking protocol may fail to start or be triggered by a trap alert, when monitoring network-connected devices running the command will restart the service to bring connectivity back to the device. A common alert is - Failed UDP-SNMP.
 
 1. SSH to the device
@@ -6,7 +6,7 @@ This networking protocol may fail to start or be triggered by a trap alert, when
 3. Enter ``service snmpd stop``
 4. Enter ``service snmpd start``
 
-## Certificate expiry
+## Certificate Expiry
 In ScienceLogic devices certificates will alert with imminent expiry or have already expired. Running the below SQL commands will identify the certificate and remove it from the database.
 
 SELECT FROM master_dev.device_certificates
@@ -16,7 +16,7 @@ DELETE FROM master_dev.device_certificates
 
 * You must have the correct 'did' code to make sure that the expired certificate is removed.
 
-## Data File Usage Elasticsearch
+## Data File Usage - Elasticsearch
 On some devices a number of indices remain stuck when the device is running in the virtual environment running the Linux commands will remove archived and outdated entries.
 
 1. SSH to device
@@ -26,7 +26,7 @@ On some devices a number of indices remain stuck when the device is running in t
 
 * Currently these commands are done manually and may have to be repeated until the logs are complete, creating an automated process of this would be a permanent solution to these alerts.
 
-## Opsview status
+## Opsview Status
 As a managed monitoring tool in the stages of implementation, it is important to keep an eye on the status whilst integrating into a new system.
 
 1. SSH to device

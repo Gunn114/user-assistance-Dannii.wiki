@@ -9,15 +9,15 @@ This will show all activity to find specific details for backups - failed, no pr
 ### Steps
 1. Navigate to Client tab in Avamar
 2. Show more '...' 
-3. Navigate to Activity - Monitor - filter
+3. Navigate to **Activity**, then select **Monitor**, and click on **filter**
 4. selecting a specific detail, here you can view a particular VM and the details of the backup log files when investigating a failed or timed out backup
-5. The summary of errors from the log will identify the root cause of the VM backup failure that can then be raised with the customer and rectified in the next backup window
+5. The summary of errors from the log will identify the root cause of the backup failure, this can be raised with the customer and rectified in the next backup window
 
 ## Activity Report
 This report generates all of the activity over the backup window in CSV format, but you will not be able to see the activity log.
 To see this report:
 
-1. On the report click 'Ctrl + A' 
+1. On the report click Ctrl + A
 2. Select All and Ctrl + C 
 3. Open an Excel spreadsheet and paste (Ctrl+ V)
 4. Select filters in Excel and filter for free space and all clients in the selected vCentre

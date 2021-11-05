@@ -1,4 +1,3 @@
-# Apic
 This is a Cisco product that manages the network hardware. Within the menu you will be familiar with the topology overview via the 'Fabric' tab. This will show all the asc controllers and their respective hardware configurations and connections.This includes but is not limited to:
 * Spines
 * leafs

@@ -40,7 +40,7 @@ As a managed monitoring tool in the stages of implementation, it is important to
 6. ``# /opt/opsview/watchdog/bin/opsview-monit status``
 7. ``# /opt/opsview/watchdog/bin/opsview-monit summary``
 
-* The outputs for the above commands will allow the system administrator to monitor system health whilst automation, network and file changes are being carried out on Opsview.
+* The outputs for the above commands will allow the System Administrator to monitor system health whilst automation, network and file changes are being carried out on Opsview.
 
 ## FTP Usage
 Alerts for ftp usage will appear when the threshold has been reached, this is set to 80%. When this alerts the file usage needs to be investigated and reduced.
@@ -51,7 +51,7 @@ Run the following 3 commands to identify file usage, above the threshold of 80% 
 3. ``df -h``
 4. ``ls -lrh``
 
-* Identifying where the file usage is above threshold will enable the administrator to run a file clean up. If the file usage is being used in ftp, there are a couple more commands that need to be run, before a clean can be implemented.
+* Identifying where the file usage is above threshold will enable the System Administrator to run a file clean up. If the file usage is being used in ftp, there are a couple more commands that need to be run, before a clean can be implemented.
 
 5. ``*/cd/dev*``
 6. ``*cd mapper*``

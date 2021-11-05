@@ -9,7 +9,7 @@ These are switches that are connected to physical devices on the infrastructure,
 ![leaf connection](https://github.com/Gunn114/user-assistance-Dannii/blob/main/leaf.jpg)
 
 ### Troubleshooting
-For example, 2 leafs down could mean both physical hardware cables are damaged or disconnected or there is a problem with host or a connection on the other side within the vCentre.
+For example; 2 leafs down could mean both physical hardware cables are damaged or disconnected or there is a problem with host or a connection on the other side within the vCentre.
 
 * Alerts for 'redundancy lost' can indicate either 1 of the leafs is down or one of the link cables is down
 * Switch upgrades - host will lose the link but will still be online and connected by another leaf

@@ -1,23 +1,5 @@
 # Storage
 
-### Troubleshooting
-
-It is important to check that the current consumed amount of the storage pool is below 84% and that subscribed storage is below 100%. This is because storage pools require 10-15% free capacity to perform maintenance tasks, such as garbage collection. The storage becomes critical after 85%.
-
-Customer will want to run backups and snapshot protection between 7-20 days, the garbage collection will clean up storage out of retention items and junk files.
-
-Maintenance activity on storage will carry out a Health File System (HFS) check that generates a Checkpoint that needs to be complete and valid to ensure backups are synced and recorded, with snapshot protection.
-
-When the scheduler state stops backups will not begin, there should be a specific time on when the backup window runs, for example between 1900-0700 hrs.
-
-There should be a backup policy in place that manages the client, groups and members, if this is disabled, backups will not run.
-
-An error for 'No VM' is likely that the customer has deleted the VM but the snapshot and copy is still within the system via the policy group. A System Administrator will have to manually update the details and remove the snapshot from the vCentre. It is good practice to check prior if there is a connection issue between the VM and the vCentre.
-
-Run the following commands on the grid:
-* ``dpnctl status``
-* ``status dpn``
-
 ## Replication Jobs
 Process that takes the data from 1 storage location to another, this will copy the VM's and ensure they are backed up. However, this does create duplicates of snapshots that should be removed manually, as these duplicates will clash when the backup is being made, causing a backup failure.
 
@@ -39,6 +21,26 @@ To see this report:
 
 ### Account Management 
 This will enable you to view events and add a VM to one of the grids. Find the VM in the sub folders of the VM entity, select the folder, this will then automatically add the VM to that domain for backup.
+
+### Troubleshooting
+
+It is important to check that the current consumed amount of the storage pool is below 84% and that subscribed storage is below 100%. This is because storage pools require 10-15% free capacity to perform maintenance tasks, such as garbage collection. The storage becomes critical after 85%.
+
+Customers will want to run backups and snapshot protection between 7-20 days, the garbage collection will clean up storage out of retention items and junk files.
+
+Maintenance activity on storage will carry out a Health File System (HFS) check that generates a Checkpoint that needs to be complete and valid to ensure backups are synced and recorded, with snapshot protection.
+
+When the scheduler state stops backups will not begin, there should be a specific time on when the backup window runs, for example between 1900-0700 hrs.
+
+There should be a backup policy in place that manages the client, groups and members, if this is disabled, backups will not run.
+
+An error for 'No VM' is likely that the customer has deleted the VM but the snapshot and copy is still within the system via the policy group. A System Administrator will have to manually update the details and remove the snapshot from the vCentre. It is good practice to check prior if there is a connection issue between the VM and the vCentre.
+
+Run the following commands on the grid:
+* ``dpnctl status``
+* ``status dpn``
+
+
 
 
 

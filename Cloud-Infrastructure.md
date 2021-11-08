@@ -21,7 +21,7 @@ This process monitors the hosts and VM's within a cluster in the vCentre. It is 
 The Storage Area Network (SAN) described in the hardware tab is made up up into logical divisions, a standard 4TB each, these are called Logical Unit Numbers (LUN).
 
 ### Virtual Machine (VM)
-These are individual installations of Operating Systems that are abstracted from running directly on the hardware using a hypervisor. Per host there will be between 50 - 100 VM's. Virtual machines run their own operating system and applications, such as windows of Linux.
+These are individual installations of Operating Systems that are abstracted from running directly on the hardware using a hypervisor. Per host there will be between 50 - 100 VM's. Virtual machines run their own operating system and applications, such as windows or Linux.
 
 ### vCentre
 This is where hosts and VM's are managed via the vSphere client. See the below image for the simplified structure.

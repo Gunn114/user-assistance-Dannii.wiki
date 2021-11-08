@@ -6,6 +6,7 @@ SolarWinds is a Network Event Management System, it is used for the monitoring a
 
 ### Detailed Overview
 Within SolarWinds, there is visibility, health and performance of the entire network architecture, visualisation of this data helps to identify connectivity issues before they become a system critical event.
+![Network architecture](https://github.com/Gunn114/user-assistance-Dannii/blob/main/SolarWinds.jpg)
 
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._

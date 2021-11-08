@@ -2,10 +2,10 @@
 
 ## Concept
 ### Summary
-SolarWinds is a Network Event Management System, it is used for the monitoring and architecture for deployed hosts, VM's and network connectivity. The manged modes of Solarwinds pushes alerts to ScienceLogic for interfaces and resources.
+SolarWinds is a Network Event Management System, it is used for the monitoring and alerting management for deployed hosts, VM's and network connectivity. The manged modes of SolarWinds pushes alerts to ScienceLogic and Moogsoft AIOps for interfaces and resources.
 
 ### Detailed Overview
-
+Within SolarWinds, there is visibility, health and performance of the entire network architecture, visualisation of this data helps to identify connectivity issues before they become a system critical event.
 
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._

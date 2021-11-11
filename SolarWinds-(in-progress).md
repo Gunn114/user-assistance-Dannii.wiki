@@ -8,8 +8,8 @@ SolarWinds is a Network Event Management System, it is used for the monitoring a
 Within SolarWinds, there is visibility, health and performance of the entire network architecture, visualisation of this data helps to identify connectivity issues before they become a system critical event.
 ![Network architecture](https://github.com/Gunn114/user-assistance-Dannii/blob/main/SolarWinds.jpg)
 
-As a host alerts for connectivity failure, in SolarWinds there is a clear root cause analysis that will identify a switch down and percentage of packet loss as well as redundancy in that zone.
-SolarWinds can provide connectivity monitoring management to all aspects of infrastructure across the business,  
+From this diagram, a host alerts for connectivity failure. In SolarWinds there is a clear root cause analysis that will identify a switch down and percentage of packet loss as well as redundancy in that zone.
+SolarWinds can provide connectivity monitoring management to all aspects of infrastructure across the business.  
 
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._

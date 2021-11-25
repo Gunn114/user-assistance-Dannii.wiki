@@ -12,7 +12,8 @@ From this diagram, a host alerts for connectivity failure. In SolarWinds there i
 SolarWinds can provide connectivity monitoring management to all aspects of infrastructure across the business.  
 
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+When using SolarWinds for the first time there are many tutorials to take you through the various components, found _here_ and a guide under the Knowledge Base is also available. One main use for SolarWinds by operators is IP address look-ups with a specific alert. To navigate to this section:
+1. _Manage subnets & IP addresses_ - This will show IP's that are available and uptime statistics, however, there are also false positives that can be shown on the dashboard for current BAU works being carried out on the network. 
 
 Task topic:
 

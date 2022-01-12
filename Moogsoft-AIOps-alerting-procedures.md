@@ -8,7 +8,7 @@ This guide lists the best practices for working with Moogsoft AIOps software. Be
 
 _Fig 1_ – Once a situation has been created assign yourself to the situation so you can investigate the alert. Once done conduct the following steps:
 1.	Create a JIRA ticket on the board (assign, own, resolve)
-2.	Add the JIRA ticket number and summary to the Moog situation.
+2.	Add the JIRA ticket number and summary to the Moog situation
 3.	Add the https link to the JIRA ticket in the ‘collaboration tab’ (this will allow other teams to see the alert especially if it is applicable to them, for example; OpenStack, VMWare, etc)
 4.	Add the https link to the Moog situation in the JIRA ticket 
 
@@ -17,7 +17,7 @@ _Fig 2_
 2.	Right click 1 of the selected alerts
 3.	Select “add to situation”
 4.	Select the situation you want to add the alert to and select “done”
-5.	Assign the alert to yourself, if not already picked up by another Operator (this is important for all critical alerts, in particular AzureStack)
+5.	Assign the alert to yourself, if not already picked up by another Operator (this is important for all critical alerts, in particular Azure Stack)
 
 _Fig 3_
 1. This highlights to other Operators before performing any actions that the situation is under investigation

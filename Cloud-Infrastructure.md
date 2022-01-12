@@ -18,7 +18,7 @@ DRS can be set to be run manually by the system administrator, partially automat
 This process monitors the hosts and VM's within a cluster in the vCentre. It is managed by heartbeat monitoring that sends a signal at intervals to the vCentre that maintains all health statuses.
 
 ### Datastores
-The Storage Area Network (SAN) described in the hardware tab is made up up into logical divisions, a standard 4TB each, these are called Logical Unit Numbers (LUN).
+The Storage Area Network (SAN) described in the hardware tab is made up into logical divisions, a standard 4TB each, these are called Logical Unit Numbers (LUN).
 
 ### Virtual Machine (VM)
 These are individual installations of Operating Systems that are abstracted from running directly on the hardware using a hypervisor. Per host there will be between 50 - 100 VM's. Virtual machines run their own operating system and applications, such as windows or Linux.

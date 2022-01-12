@@ -45,11 +45,11 @@ These use VMFS datastores backed by SAN's for the environment.
 
 * SAN - A collection of Hard Disks in a rack presented as 1 block of storage
 * Managed by Unisphere (software) and divided into Logical Unit numbers (LUN)
-* LUN's are presented to the ESXi hosts over fiber optic cabling
-* From vSphere a datastore can be created by taking one of the LUN's and formatting to VMFS
+* LUNs are presented to the ESXi hosts over fiber optic cabling
+* From vSphere a datastore can be created by taking one of the LUNs and formatting to VMFS
 
 ### Unified Computing System (UCS)
-They are converged data center architecture that integrates computing, networking and storage resources to increase efficiency and enable centralised management. Simplifying the number of devices that need to be connected, configured, cooled and secured.
+They are converged data center architecture that integrates computing, networking and storage resources to increase efficiency and enable centralised management. Simplifying the number of devices that need to be connected, configured, cooled, and secured.
 
 Known products like Cisco UCS have the ability to support traditional operating system (OS) and application stacks in physical environments, and optimized for virtualised environments. Similar systems include HP BladeSystem Matrix, Liquid Computing's LiquidIQ, Sun Modular Datacenter and InteliCloud 360.
 
